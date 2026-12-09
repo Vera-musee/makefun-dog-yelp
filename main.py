@@ -9,8 +9,8 @@ from pathlib import Path
 
 LINE = (
     "1 star: the mailman brought me nothing again, just bills and a coupon "
-    "for the vacuum, so I barked at the door for twenty minutes and will "
-    "be back tomorrow to do it all again."
+    "for the vacuum, so I barked at the door for twenty minutes. Will "
+    "return tomorrow to do it all again. Would not recommend."
 )
 
 
